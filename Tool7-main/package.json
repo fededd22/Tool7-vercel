@@ -1,0 +1,13 @@
+{
+  "name": "apkpatcher-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ApkPatcher web UI: static front-end + Node.js API on Vercel, Node.js worker for the heavy job",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node worker/server.js",
+    "setup": "node worker/setup.js",
+    "check": "node --check worker/server.js && node --check worker/setup.js && node --check api/config.js",
+    "vercel-build": "echo 'static build: nothing to compile'"
+  }
+}
