@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+tools/
+data/
+worker/bin/
+worker/.cmd
+.vercel/
